@@ -1,0 +1,44 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA256
+
+Architectures: amd64
+Codename: liteaura
+Components: main
+Date: Sat, 19 Dec 2026 17:23:22 +0000
+Description: LiteAura application repository
+Label: LiteAura
+Origin: LiteAura
+Suite: liteaura
+MD5Sum:
+ a35f5b5a81b1144585c175044eda63ed             3567 main/binary-amd64/Packages
+ eb2c3e0ad84579530adca59c3cefba6b             1704 main/binary-amd64/Packages.gz
+ e192ea8bcd9dbc4d4536e5459075795b             1776 main/binary-amd64/Packages.xz
+SHA1:
+ f9fbc2b1d076216ff855cfc193ebb61ec20e2a35             3567 main/binary-amd64/Packages
+ c7c6b68ab1019eb957ed3caf0574105af4ba5347             1704 main/binary-amd64/Packages.gz
+ e64a771561d5d4e31fc79bf9a4d3eabc385e44be             1776 main/binary-amd64/Packages.xz
+SHA256:
+ 7b8ba2774e4e8ebd2c4485bed3142d4e5f9412651450c5df3430e56bdc746fed             3567 main/binary-amd64/Packages
+ d150ec7ab02db7521873592362a1f05e7cb43b0be9de527ca0c1f52b7fa11739             1704 main/binary-amd64/Packages.gz
+ 1aa32fd1a8529de883dcc57eafbc130e48ca1bb174cb0c1bab74bb605ae9090b             1776 main/binary-amd64/Packages.xz
+SHA512:
+ f5e4381da0aa114a13cb8e966950f288baa38119f37c180e77880949388f20f4aba43bfc63b9d699a7b9d976d747af66925668232d5607041f49e483145f503c             3567 main/binary-amd64/Packages
+ 15954636b53e599d10a8b267f1ff872bb3d7556b9abac8a8d494ff8a20eb9e4716dfb2449734e24369927f6ce71d8f4ebc628bcaad77008b40da043382d031d0             1704 main/binary-amd64/Packages.gz
+ 27086ccea7e30394be6e02e8cd75c86c64cbea860cc1cb127fed239be65e237b8e563a95e12107d6cd7f2b7be1cf65369fb29e0b2adc8cacf342bd6e97f5f117             1776 main/binary-amd64/Packages.xz
+Acquire-By-Hash: yes
+-----BEGIN PGP SIGNATURE-----
+
+iQIzBAEBCAAdFiEEBkxhgP7nsQGEPvDBLJsNbL4klg8FAmsmvYoACgkQLJsNbL4k
+lg9/kxAAlizS/4D093kRPmuEt8KInGVS8q/TWMJO3uA90kVowsHeMtain8YhQgzP
+1CaBOk4dk1z/nuy+o9I7vOF70dv07x7SG2DvBcOp/GHYuMqgOYAsPL1xiSISiVWw
+T6VyfySc77p0gN/dOQ0+J2G2sl7oFPKo6em07GN2zbNQ0o+/MJ9+VTo6oz0/x2A/
+Dw4nUXHmL/5xtEpJZ/d2S6jUFPlNnvDFL2YgN7WeKjLG2qFf5gL1UsaPGl00U+rq
+dM24nXc9rje7zmP2o9Gb7gFl+vkU8lZToTORcMyyWPgJEMofpKa77205V9RwPiMh
+9HIb8AuQgqK9cFDa09ZeC55IWcY4w72XANholi++ZNq9QFX1sVc6asBX94AMtGvM
+Ah+uGw/PuRYr15jt/aP5Mp6UhrIR5e/smUKix0YjHzfWTQjLsWRKs/pjbwA+yIn6
+F0Rchg5EqW3M5/531xHgr/WLqHC+MhpcaLKpF7A5MCexGpYqzxurREc9cGwIHj91
+EZZxiNdMesg9k5emGgMKELuqsf0QA3mRveTRKh65YLQjam84jcPZqWvHfZnfuRFV
+rzKmWlizRMgcB+zaT85umXuX6KGGs7THCi08zjuNZ7COQpRSF0hzeLSUfotnPEJg
+vMYFoNCTjCWzCtBfGX5OSXCZUYdkOHujJjY3Tb6DQgwVuxqvvao=
+=+aFa
+-----END PGP SIGNATURE-----
